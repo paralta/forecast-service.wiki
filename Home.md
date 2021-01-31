@@ -1,1 +1,1 @@
-Welcome to the forecast-service wiki!
+![service-architecture](https://user-images.githubusercontent.com/46568597/106399505-eccc5300-6410-11eb-9d23-d3166f9a9e7e.jpg)
